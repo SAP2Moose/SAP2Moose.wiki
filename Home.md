@@ -21,3 +21,12 @@ During the early development phase the includes Z_MSE, Z_FAMIX and Z_SAp_2_FAMIX
 
 The coding is developed using ABAP 7.40 syntax. An adoption to older ABAP relases should be possible with some efforts. As ABAP 7.40 has many powerfull new statements, developing for older ABAP releases would significantly slow down the development.
 
+The program is currently in an early development phases. Not all diagrams in the Moose panel may work.
+
+Definitively working should be:
+
+The system attraction diagram accessible after selecting classes and choosing Visualize -> System Attraction
+
+Probably working:
+
+Select classes and choose Visualize -> Bluepring complexity (But not yet tested for completeness)

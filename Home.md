@@ -2,6 +2,8 @@ Welcome to the Moose-FAMIX-SAP-Extractor wiki!
 
 Please visit http://www.moosetechnology.org/ for an overview what can be done using an extracted FAMIX mse model.
 
+This wikis is open for editing by everyone with a github account.
+
 An example: A simple system attraction diagram contains global and local classes, methods and attributes that I created on a test system. Black are classes, red methods, blue attributes. Shown are inheritances between classes and invocations and accesses by model. This is more detailed than an UML class diagram. Some components in the picture belong to the Moose FAMIX extractor. In Moose the name of the components are displayed if the mouse is moved over them, this is shown here for one local class.
 
 

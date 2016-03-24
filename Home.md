@@ -8,8 +8,7 @@ This wikis is open for editing by everyone with a github account.
 
 An example: A simple system attraction diagram contains global and local classes, methods and attributes that I created on a test system. Black are classes, red methods, blue attributes. Shown are inheritances between classes and invocations and accesses by model. This is more detailed than an UML class diagram. Some components in the picture belong to the Moose FAMIX extractor. In Moose the name of the components are displayed if the mouse is moved over them, this is shown here for one local class.
 
-
-![A simple system attraction diagram contains global and local classes, methods and attributes that I created on a test system. Some belong to the Moose FAMIX extractor.](https://lh3.googleusercontent.com/qpqKH906y_wWjwBwqnK2REaFcOMclSmMHAnQaaByt0Qbgl78Sj6h_ZdH0p556SBHEPDC-I_2Vq_MW3OPPvPKDsTcUV_RPm6YYoefpOWAHONJGMI5LM5bvpEgm-tPoeH0qfVMSyKkZ-CpGfDSutjfK0esupVcLRzq5y9AzB2Mr1HETZIHZwTsSL7nwpbNEksXEGOo5FyBh1LzfiPzPTeu45BXgKJ0UbiGGj_eSTdRkGvdLV8F0c2AfThjbudiLiJq71hvhHw8ihI_YkcpAcK4srmZMkUnGeh9Rr3bBXknvtWr7GhfTrVWT2XabmyXEcglKJ8SzgzbN12jKRX3RDAGbK_cq8CnmAX7ByICDXbc5z7uEH2EPLGzUoQxVRiwN9eK_f7vB3_cT4I6k53V-hACnhxNEsNkkjFeBBWL1pmqkPDlpYxEk_rQKddcbkXP084h2Ws64R3xu0rW3qPSxJAUYOdvuXAuuXCAVkQg3wqwVXbRSsl4MhlcTFrmwHZAXLN8zIBAQIeRNSTU-neQA8t5QF4Mn9ZLyTAFgaZaxLTbFxo9-5qccI2aNSrbWf_yLuHetq6X=w577-h529-no)
+![Simple Association Diagramm](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/blob/master/wiki_pictures/Simple_Association_Diagramm.png)
 
 The solution consist of four parts:
 

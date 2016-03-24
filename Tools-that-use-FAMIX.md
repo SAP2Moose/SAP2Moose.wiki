@@ -1,1 +1,0 @@
-See for instance this german article that describes Moose and CodeCity [Bildersprache - Sourcecode als Stadt visualisieren](http://www.visualstudio1.de/PDF/Artikel_der_Woche_41_Cities.pdf)

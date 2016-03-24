@@ -5,20 +5,35 @@ Select all classes you want to analyze.
 Click on the folder "Evaluator". Insert the following coding:
 
 "Found on https://www.facebook.com/ObjectProfile/"
+
 |methods b|
+
 methods := self flatCollect: #methods.
+
 b := RTMondrian new.
+
 b shape rectangle withTextAbove.
+
 b nodes: self forEach: [ :cls |
+
 b nodes: cls methods.
+
 b layout grid.d
+
 ].
+
 b shape line
+
 color: (Color red alpha: 0.2); width: 3.
+
 b edges 
+
 objects: methods;
+
 connectToAll: [ :m | m queryAllIncomingInvocations atMethodScope ].
+
 b layout circle .
+
 b
 
 Select all coding !

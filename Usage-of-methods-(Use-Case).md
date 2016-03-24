@@ -7,6 +7,7 @@
 ## Run the report to extract a model
 * Run the report
 * Insert SABP_RTTI into the field Package to be analyzed. That is the package of the Runtime Type Services (RTTS) Make shure that Download model to file is selected
+* Choose "Usage outside package grouped". This prevents that all classes that use the RTTS are also extracted.
 * Run the report
 * Save the file to the disk (The extension mse should be added automatically)
 
@@ -27,6 +28,7 @@
 
 ## Import a mse model to Moose.
 * Click on the upper right corner on the icon where MSE is written above
+* Pharo 5 is still a development version. So dumps may occur quite often. You may safe a actual image by clicking with the left mouse button on the desktop and choosing save. So you will use less work in that case.
 
 Select all classes you want to analyze.
 
@@ -58,3 +60,7 @@ You should see something like:
 ![Classes with names and method usages SABP_RTTI](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/blob/master/wiki_pictures/Classes_with_names_and_method_usages_SABP_RTTI.png)
 
 You can click on the picture and draw the objects to a place where you want to have them.
+
+![Classes with names and method usages SABP RTTI adapted](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/blob/master/wiki_pictures/Classes_with_names_and_method_usages_SABP_RTTI_adapted.png)
+
+The name of the method will be displayed when you move the mouse over one of the small boxes.

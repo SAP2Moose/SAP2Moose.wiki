@@ -4,8 +4,6 @@ Download the .abap files and insert them into a own report.
 
 Replace the name of the report with your name (Report may work, but dumps could still occur).
 
-You may use the include or just paste the coding of the include after the outcommented include statements. This enables the usage of refactoring tools in Eclipse for the include coding and may facilitate the work.
-
 When uploading again.
 
 Put the coding of the include again into the includes.

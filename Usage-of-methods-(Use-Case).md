@@ -9,7 +9,7 @@
 * Insert SABP_RTTI into the field Package to be analyzed. That is the package of the Runtime Type Services (RTTS) Make shure that Download model to file is selected
 * Choose "Usage outside package grouped". This prevents that all classes that use the RTTS are also extracted.
 * Run the report
-* Save the file to the disk (The extension mse should be added automatically)
+* Save the file to the disk (The extension mse should be added automatically). mse is the container format used to store the model information (It resembles XML). The model itself is in FAMIX.
 
 ## Download and install Pharo 5
 * Go to [http://pharo.org/download](http://pharo.org/download) to download the virtual machine for your system. Currently you should download Pharo 5
@@ -26,7 +26,7 @@
 * Choose the image for Moose you want to use
 * Click with the left mouse button on the desktop and choose Moose -> Moose Panel
 
-## Import a mse model to Moose.
+## Import a mse file to Moose.
 * Click on the upper right corner on the icon where MSE is written above
 * Pharo 5 is still a development version. So dumps may occur quite often. You may safe a actual image by clicking with the left mouse button on the desktop and choosing save. So you will use less work in that case.
 

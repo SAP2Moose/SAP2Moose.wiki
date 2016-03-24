@@ -1,1 +1,1 @@
-Empty
+[Usage of methods (Use Case)Usage of methods (Use Case)](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/wiki/Usage-of-methods-(Use-Case))

@@ -31,5 +31,3 @@ Probably working:
 Select classes and choose Visualize -> Bluepring complexity (But not yet tested for completeness)
 
 [How to use and change](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/wiki/How-to-use-and-change)
-
-[Tools that use FAMIX](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/wiki/Tools-that-use-FAMIX)

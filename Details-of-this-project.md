@@ -10,9 +10,9 @@ ABAP Report Z_MOOSE_EXTRACTOR - Requires both includes to work. Contains an exam
 
 During the early development phase the includes Z_MSE, Z_FAMIX and Z_SAp_2_FAMIX are not stored separately in the moment, but only marked as such in the coding. This simplifies development.
 
-The coding is developed using ABAP 7.40 syntax. An adoption to older ABAP relases should be possible with some efforts. As ABAP 7.40 has many powerfull new statements, developing for older ABAP releases would significantly slow down the development.
+The coding is developed using ABAP 7.31 syntax. A program to convert between versions is included in the repository but currently not used.
 
-The program is currently in an early development phases. Not all diagrams in the Moose panel may work.
+The program is currently in an early development phases. Not all diagrams in the Moose panel may work. Many attributes are yet not filled by the extractor.
 
 Definitively working should be:
 

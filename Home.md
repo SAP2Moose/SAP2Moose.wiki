@@ -32,3 +32,7 @@ The system attraction diagram accessible after selecting classes and choosing Vi
 Probably working:
 
 Select classes and choose Visualize -> Bluepring complexity (But not yet tested for completeness)
+
+[How to use and change|How to use and change]]
+
+[Tools that use FAMIX|Tools that use FAMIX]]

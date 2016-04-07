@@ -19,7 +19,9 @@
 
 ## Download Moose 6
 * Go to [http://www.moosetechnology.org/](http://www.moosetechnology.org/) and download an image for Moose 6.
-* Unzip to a folder on your computer. If the image is placed in the same folder as the Pharo virtual machine it will be used whenever the machine is started. As it is common to have many images it is advisable to save the image in another folder. In that case a dialogue is shown after starting Pharo to choose the correct image
+* Unzip to a folder on your computer. If the image is placed in the same folder as the Pharo virtual machine it will be used whenever the machine is started. As it is common to have many images it is advisable to save the image in another folder. In that case a dialogue is shown after starting Pharo to choose the correct image.
+
+You may also install the latest Pharo Image (Development) and download the development version of Moose as described at [http://www.smalltalkhub.com/#!/~Moose/Moose](http://www.smalltalkhub.com/#!/~Moose/Moose).
 
 ## Start Moose 6
 * Go to the folder with the Pharo virtual machine and execute the file Pharo.exe

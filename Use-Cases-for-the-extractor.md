@@ -8,4 +8,4 @@ This is a complete description on how to install and use the extractor to displa
 
 A diagram with usages of methods and accesses to attributes:
 
-[Usage of methods and attributes (Use Case)]()
+[Usage of methods and attributes (Use Case)](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/wiki/Usage-of-methods-and-attributes-(Use-case))

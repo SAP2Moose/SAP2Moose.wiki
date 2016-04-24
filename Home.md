@@ -11,6 +11,8 @@ See [Details of this project](https://github.com/RainerWinkler/Moose-FAMIX-SAP-E
 
 ![Invocations of methods and accesses to attributes](https://raw.githubusercontent.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/master/wiki_pictures/Classes_with_method_attr_usage.png)
 
+See [Usage of methods and attributes (Use Case)](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/wiki/Usage-of-methods-and-attributes-(Use-case)) for an explanation of the above diagramm.
+
 ![Simple Association Diagramm](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/blob/master/wiki_pictures/Simple_Association_Diagramm.png)
 
 Explanation of this picture: A simple system attraction diagram contains global and local classes, methods and attributes that I created on a test system. Black are classes, red methods, blue attributes. Shown are inheritances between classes and invocations and accesses by model. This is more detailed than an UML class diagram. Some components in the picture belong to the Moose FAMIX extractor. In Moose the name of the components are displayed if the mouse is moved over them, this is shown here for one local class.

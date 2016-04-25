@@ -24,4 +24,4 @@ Or download the scripts from this page from Smalltalk Hub by entering this scrip
         package: 'Famix-Extensions';
         load.
 
-Select Classes, make right click Visualize -> Dependencies 1 and Dependencies 2 ... Some coloring is hard coded there so you may open the system browser, find the class "FAMIXClassGroup" and adapt for instance the method "view_Method_Usage_2".
+Select Classes, make right click Visualize -> "RW Dependencies 1" and "RW ..." Some coloring is hard coded there so you may open the system browser, find the class "FAMIXClassGroup" and adapt for instance the method "view_Method_Usage_2".

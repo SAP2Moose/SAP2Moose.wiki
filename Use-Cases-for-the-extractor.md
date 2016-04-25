@@ -10,6 +10,10 @@ A diagram with usages of methods and accesses to attributes:
 
 [Usage of methods and attributes (Use Case)](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/wiki/Usage-of-methods-and-attributes-(Use-case))
 
+A diagram where the classes are grouped by packages and usages of methods and accesses to attributes are shown:
+
+[Usage grouped by packages (Use Case)](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/wiki/Usage-grouped-in-packages-(Use-Case))
+
 ### Add this diagrams to the context menu in Moose
 Either follow the guideline on http://agilevisualization.com/ in the Book outline Part III - Applications 4. Analyzing Software using Moose 7. Reusing visualization.
 

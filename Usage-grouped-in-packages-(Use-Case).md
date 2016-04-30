@@ -8,6 +8,7 @@ Load the model to the moose panel, select classes to be analyzed and add this sc
 
     "Adapted by Rainer Winkler from original by Alexandre Bergel, posted on 11 April 2016 on https://www.facebook.com/ObjectProfile"
     "Add grouping to packages by Rainer Winkler"
+    "Used black arrows for invocations between methods (Rainer Winkler 30 April 2016)"
     | b lb |
     b := RTMondrian new.
     b shape rectangle withTextAbove: #name; fillColor: Color white; borderColor: Color black.
@@ -41,12 +42,12 @@ Load the model to the moose panel, select classes to be analyzed and add this sc
     ].
     	
     
-    b shape line color: Color red trans.
+    b shape line color: Color black trans.
     b edges
         objects: self allMethods;
         connectToAll: [ :m | m queryAllOutgoingInvocations atMethodScope ].
     
-    b shape line color: Color blue trans.
+    b shape arrowedLine color: Color black trans.
     
     b edges 
         elements: b view elements;
@@ -66,10 +67,10 @@ Load the model to the moose panel, select classes to be analyzed and add this sc
     lb := RTLegendBuilder new  .
     lb view: b view.
     lb addText: 'Visualization of classes extracted from an SAP/ABAP application'.
-    lb addColor: Color blue text: 'Class attribute'.
-    lb addColor: Color red text: 'Class method'.
+    lb addColor: Color blue text: 'Class attribute (Other color if colored by name)'.
+    lb addColor: Color red text: 'Class method (Other color if colored by name)'.
     lb addLineColor: Color blue text: 'Access to attribute'.
-    lb addLineColor: Color red text: 'Invocation between methods'.
+    lb addLineColor: Color black text: 'Invocation between methods'.
     lb build.
     
     b inspect

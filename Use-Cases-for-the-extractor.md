@@ -20,7 +20,7 @@ Either follow the guideline on http://agilevisualization.com/ in the Book outlin
 Or download the scripts from this page from Smalltalk Hub by entering this script to the playground and perform Do it and Go (after selecting it completely):
 
     Gofer new
-        smalltalkhubUser: 'RainerWinkler' project: 'RW_Test_Visualizations_1';
+        smalltalkhubUser: 'RainerWinkler' project: 'RW-Moose-Diagram';
         package: 'Famix-Extensions';
         load.
 

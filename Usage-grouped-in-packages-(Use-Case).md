@@ -15,7 +15,7 @@ You can load the coding for the following script also from Smalltalkhub on http:
     Handles the modifies DBTable to color database tables differently
     "
 
-	<menuItem: 'RW Method Usages in Packages' category: 'Visualize'>
+
 	| b lb |
 	b := RTMondrian new.
 	b shape rectangle

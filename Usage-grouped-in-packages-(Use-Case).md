@@ -103,9 +103,9 @@ You can load the coding for the following script also from Smalltalkhub on http:
 			b edges
 				elements: b view elements;
 				"Use if allAccesses returns something: 
-source: self allAccesses connectFrom: #from to: #variable."
+    source: self allAccesses connectFrom: #from to: #variable."
 					"Use if allAccesses is not working:"
-					source: (pack classes flatCollect: [ :c | c incomingAccesses ]) connectFrom: #from to: #variable.
+					source: (pack classes flatCollect: [ :c | c incomingAccesses ]) connectFrom: #from     to: #variable.
 			b layout grid ].
 	"For the classes"
 	b layout grid.

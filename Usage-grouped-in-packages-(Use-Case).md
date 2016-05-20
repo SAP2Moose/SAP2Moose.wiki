@@ -6,71 +6,118 @@ In this example all attributes where the name begins with STRUCTKIND* are colore
 
 Load the model to the moose panel, select classes to be analyzed and add this script to the folder Evaluator. Do not forget to select the complete script and perform "Do it and go".
 
-    "Adapted by Rainer Winkler from original by Alexandre Bergel, posted on 11 April 2016 on https://www.facebook.com/ObjectProfile"
-    "Add grouping to packages by Rainer Winkler"
-    "Used black arrows for invocations between methods (Rainer Winkler 30 April 2016)"
-    | b lb |
-    b := RTMondrian new.
-    b shape rectangle withTextAbove: #name; fillColor: Color white; borderColor: Color black.
-    b nodes: self allModelPackages forEach:[ :pack |
-    	b shape box withTextBelow: #name.
-    
-    	b nodes: pack classes forEach: [ :cls |
-        b shape box noBorder; fillColor: Color transparent.
-        b node: 'attributes' forIt: [
-            b shape box color: Color blue.
-            b shape rectangle fillColor: Color blue.
-            b shape rectangle 
-               if: [  :m | '*' match: m name ] fillColor: Color blue;
-    "Color certain attributes in green"
-               if: [  :m | 'STRUCTKIND*' match: m name ] fillColor: Color green.
-            b nodes: cls attributes.
-            b layout grid.
-        ].
-    
-        b shape box noBorder; fillColor: Color transparent.
-        b node: 'methods' forIt: [
-            b shape box color: Color red.
-            b shape rectangle 
-              if: [ :m | '*' match: m name ] fillColor: Color red;
-    "Color certain methods in yellow"
-              if: [ :m | 'CREATE*' match: m name ] fillColor: Color yellow.
-            b nodes: cls methods.
-            b layout grid.
-        ]. 
-        b layout verticalLine.
-    ].
-    	
-    
-    b shape line color: Color black trans.
-    b edges
-        objects: self allMethods;
-        connectToAll: [ :m | m queryAllOutgoingInvocations atMethodScope ].
-    
-    b shape arrowedLine color: Color black trans.
-    
-    b edges 
-        elements: b view elements;
-    "Use if allAccesses returns something: 
-    source: self allAccesses connectFrom: #from to: #variable."
-    "Use if allAccesses is not working:"
-    source: ( pack classes flatCollect: [:c | c incomingAccesses  ] ) connectFrom: #from to: #variable. 
-        	
-    	
-    	
-    	
-    	b layout grid.
-    	].
-    b layout grid.
-    b build.
-    
-    lb := RTLegendBuilder new  .
-    lb view: b view.
-    lb addText: 'Visualization of classes extracted from an SAP/ABAP application'.
-    lb addColor: Color blue text: 'Class attribute (Other color if colored by name)'.
-    lb addColor: Color red text: 'Class method (Other color if colored by name)'.
-    lb addLineColor: Color blue text: 'Access to attribute'.
-    lb addLineColor: Color black text: 'Invocation between methods'.
-    lb build.
-    
-    b inspect
+You can load the coding for the following script also from Smalltalkhub on http://www.smalltalkhub.com/#!/~RainerWinkler/RW-Moose-Diagram/
+
+	" Thanks to Andre Bergel for the first version with Accesses to attributes
+  Grouping into packages by Rainer Winkler "
+
+	"Version from 20.05.2016
+Handles the modifies DBTable to color database tables differently
+"
+
+	<menuItem: 'RW Method Usages in Packages' category: 'Visualize'>
+	| b lb |
+	b := RTMondrian new.
+	b shape rectangle
+		withTextAbove: #name;
+		fillColor: Color white;
+		borderColor: Color black.
+	b
+		nodes: self allModelPackages
+		forEach: [ :pack | 
+
+			b shape box
+				withTextBelow: #name;
+				fillColor: Color gray;
+				borderColor: Color black.
+			b
+				nodes: (pack classes select: [ :each | (each modifiers includesAnyOf: #(ABAPGlobalClass ABAPGlobalInterface ABAPLocalClass) ) or: each modifiers isEmpty ]  )
+				forEach: [ :cls | 
+					b shape box
+						noBorder;
+						fillColor: Color transparent.	"blue "
+					b
+						node: 'attributes'
+						forIt: [ b shape box color: Color blue.
+							b shape rectangle fillColor: Color blue.
+							b shape rectangle
+								if: [ :m | '*' match: m name ] fillColor: Color blue;
+								"Color certain attributes in green"
+									if: [ :m | 'STRUCTKIND*' match: m name ] fillColor: Color green.
+							b nodes: cls attributes.
+							b layout grid ].
+					b shape box
+						noBorder;
+						fillColor: Color transparent.
+					b
+						node: 'methods'
+						forIt: [ b shape box color: Color red.
+							b shape rectangle
+								if: [ :m | '*' match: m name ] fillColor: Color red;
+								"Color certain methods in yellow"
+									if: [ :m | 'CREATE*' match: m name ] fillColor: Color yellow.
+							b nodes: cls methods.
+							b layout grid ].
+					b layout verticalLine	"End" ].
+
+			"For the database tables"
+			b shape box
+				withTextBelow: #name;
+				fillColor: Color white;
+				borderColor: Color black.
+			b
+				nodes: (pack classes select: [ :each | each modifiers includes: 'DBTable' ])
+				forEach: [ :cls | 
+					b shape box
+						noBorder;
+						fillColor: Color transparent.	"blue "
+					b
+						node: 'attributes'
+						forIt: [ b shape box color: Color blue.
+							b shape rectangle fillColor: Color blue.
+							b shape rectangle
+								if: [ :m | '*' match: m name ] fillColor: Color blue;
+								"Color certain attributes in green"
+									if: [ :m | 'STRUCTKIND*' match: m name ] fillColor: Color green.
+							b nodes: cls attributes.
+							b layout grid ].
+					b shape box
+						noBorder;
+						fillColor: Color transparent.
+					b
+						node: 'methods'
+						forIt: [ b shape box color: Color red.
+							b shape rectangle
+								if: [ :m | '*' match: m name ] fillColor: Color red;
+								"Color certain methods in yellow"
+									if: [ :m | 'CREATE*' match: m name ] fillColor: Color yellow.
+							b nodes: cls methods.
+							b layout grid ].
+					b layout verticalLine	"End" ].
+			b shape arrowedLine color: Color red trans.
+			b shape head color: Color black.
+			b edges
+				objects: self allMethods;
+				connectToAll: [ :m | m queryAllOutgoingInvocations atMethodScope ].
+			b shape line color: Color blue trans.
+			b edges
+				elements: b view elements;
+				"Use if allAccesses returns something: 
+source: self allAccesses connectFrom: #from to: #variable."
+					"Use if allAccesses is not working:"
+					source: (pack classes flatCollect: [ :c | c incomingAccesses ]) connectFrom: #from to: #variable.
+			b layout grid ].
+	"For the classes"
+	b layout grid.
+	b build.
+	lb := RTLegendBuilder new.
+	lb view: b view.
+	lb addText: 'Visualization of classes extracted from an SAP/ABAP application'.
+	lb addColor: Color gray text: 'Class'.
+	lb addColor: Color white text: 'Database table'.
+	lb addColor: Color blue text: 'Class attribute or Dummy Attribute for DataBase Table (Other color if colored by name)'.
+	lb addColor: Color red text: 'Class method (Other color if colored by name)'.
+	lb addLineColor: Color blue text: 'Access to attribute'.
+	lb addLineColor: Color black text: 'Invocation between methods'.
+	lb build.
+	b inspect

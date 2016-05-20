@@ -9,11 +9,11 @@ Load the model to the moose panel, select classes to be analyzed and add this sc
 You can load the coding for the following script also from Smalltalkhub on http://www.smalltalkhub.com/#!/~RainerWinkler/RW-Moose-Diagram/
 
 	" Thanks to Andre Bergel for the first version with Accesses to attributes
-  Grouping into packages by Rainer Winkler "
+      Grouping into packages by Rainer Winkler "
 
 	"Version from 20.05.2016
-Handles the modifies DBTable to color database tables differently
-"
+    Handles the modifies DBTable to color database tables differently
+    "
 
 	<menuItem: 'RW Method Usages in Packages' category: 'Visualize'>
 	| b lb |

@@ -107,15 +107,15 @@ You can load the coding for the following script also from Smalltalkhub on http:
 			b edges
 				elements: b view elements;
 				"Use if allAccesses returns something: 
-source: self allAccesses connectFrom: #from to: #variable."
-					"Use if allAccesses is not working:"
-					source: (pack classes flatCollect: [ :c | c incomingAccesses ]) connectFrom: #from to: #variable ].	"Draw arrows"
-	"b layout grid."
-	"For the classes"
-	b build.
-	lb := RTLegendBuilder new.
-	lb view: b view.
-	lb addText: 'Visualization of classes extracted from an SAP/ABAP application'.
+    source: self allAccesses connectFrom: #from to: #variable."
+    					"Use if allAccesses is not working:"
+    					source: (pack classes flatCollect: [ :c | c incomingAccesses ]) connectFrom: #from     to: #variable ].	"Draw arrows"
+    	"b layout grid."
+    	"For the classes"
+    	b build.
+    	lb := RTLegendBuilder new.
+    	lb view: b view.
+    	lb addText: 'Visualization of classes extracted from an SAP/ABAP application'.
 	lb addColor: Color gray text: 'Class'.
 	lb addColor: Color white text: 'Database table'.
 	lb addColor: Color blue text: 'Class attribute or Dummy Attribute for DataBase Table (Other color if colored by name)'.

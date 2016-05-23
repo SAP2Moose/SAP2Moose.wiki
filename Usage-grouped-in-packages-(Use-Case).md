@@ -7,31 +7,30 @@ In this example all attributes where the name begins with STRUCTKIND* are colore
 Load the model to the moose panel, select classes to be analyzed and add this script to the folder Evaluator. Do not forget to select the complete script and perform "Do it and go".
 
 You can load the coding for the following script also from Smalltalkhub on http://www.smalltalkhub.com/#!/~RainerWinkler/RW-Moose-Diagram/
-
-	" Thanks to Andre Bergel for the first version with Accesses to attributes
-      Grouping into packages by Rainer Winkler "
+    	" Thanks to Andre Bergel for the first version with Accesses to attributes
+  Grouping into packages by Rainer Winkler "
 
 	"Version from 20.05.2016
     Handles the modifies DBTable to color database tables differently
+    	Version 23.05.2016 solve issue with missed lines
     "
-
-
-	| b lb |
-	b := RTMondrian new.
-	b shape rectangle
-		withTextAbove: #name;
-		fillColor: Color white;
-		borderColor: Color black.
-	b
-		nodes: self allModelPackages
-		forEach: [ :pack | 
-
-			b shape box
-				withTextBelow: #name;
-				fillColor: Color gray;
-				borderColor: Color black.
-			b
-				nodes: (pack classes select: [ :each | (each modifiers includesAnyOf: #(ABAPGlobalClass ABAPGlobalInterface ABAPLocalClass) ) or: each modifiers isEmpty ]  )
+    
+    
+    	| b lb |
+    	b := RTMondrian new.
+    	b shape rectangle
+    		withTextAbove: #name;
+    		fillColor: Color white;
+    		borderColor: Color black.
+    	b
+    		nodes: self allModelPackages
+    		forEach: [ :pack | 
+    			b shape box
+    				withTextBelow: #name;
+    				fillColor: Color gray;
+    				borderColor: Color black.
+    			b
+    				nodes: (pack classes select: [ :each | (each modifiers includesAnyOf: #(#ABAPGlobalClass #ABAPGlobalInterface #ABAPLocalClass)) or: each modifiers isEmpty ])
 				forEach: [ :cls | 
 					b shape box
 						noBorder;
@@ -94,6 +93,11 @@ You can load the coding for the following script also from Smalltalkhub on http:
 							b nodes: cls methods.
 							b layout grid ].
 					b layout verticalLine	"End" ].
+			b layout grid ].
+	b layout grid.
+	"Now assign the arrows after all nodes are calculated"
+	self allModelPackages
+		do: [ :pack | 
 			b shape arrowedLine color: Color red trans.
 			b shape head color: Color black.
 			b edges
@@ -103,12 +107,11 @@ You can load the coding for the following script also from Smalltalkhub on http:
 			b edges
 				elements: b view elements;
 				"Use if allAccesses returns something: 
-    source: self allAccesses connectFrom: #from to: #variable."
+source: self allAccesses connectFrom: #from to: #variable."
 					"Use if allAccesses is not working:"
-					source: (pack classes flatCollect: [ :c | c incomingAccesses ]) connectFrom: #from     to: #variable.
-			b layout grid ].
+					source: (pack classes flatCollect: [ :c | c incomingAccesses ]) connectFrom: #from to: #variable ].	"Draw arrows"
+	"b layout grid."
 	"For the classes"
-	b layout grid.
 	b build.
 	lb := RTLegendBuilder new.
 	lb view: b view.

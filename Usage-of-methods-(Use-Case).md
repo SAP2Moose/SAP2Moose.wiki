@@ -15,7 +15,7 @@
 * Go to [http://pharo.org/download](http://pharo.org/download) to download the virtual machine for your system. Currently you should download Pharo 5
 * Unzip to a folder on your computer
 * You do not need the Pharo 5 image, you will instead need the Moose 6 image
-* Download the Pharo 4.0 sources and extract them into the same folder where the Pharo 5 virtual machine is placed
+* You will probably not need the Pharo 4.0 sources as Pharo 5 is meanwhile released and Moose 6 nearto. In case you need then, extract them into the same folder where the Pharo 5 virtual machine is placed
 
 ## Download Moose 6
 * Go to [http://www.moosetechnology.org/](http://www.moosetechnology.org/) and download an image for Moose 6.

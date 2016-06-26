@@ -1,4 +1,4 @@
-Alexandre Bergel made us a script to display usages of methods and accesses to attributes:
+Alexandre Bergel made a script to display usages of methods and accesses to attributes:
 
 ![Packages with invocations of methods and accesses to attributes](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/blob/master/wiki_pictures/Packages_with_classes_and_usages.png?raw=true)
 

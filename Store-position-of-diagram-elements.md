@@ -2,7 +2,7 @@ The diagrams are often very complex. It is therefore often needed to move elemen
 
 It is now possible to store this positions and to use it while displaying the diagram "RW Method Usages in Packages".
 
-This is a beta version. Please give feedback. Some functions are still missed: Unwanted views have to be deleted manually in the inspector. If a new model has new classes, attributes and methods, this may cause problems. Also it is assumed, that classes have unique names, this may not be true in all models, as the SAP Extractor uses FAMIX classes also for database tables.
+This is a beta version that is currently under development. Please give feedback. Some functions are still missed: Unwanted views have to be deleted manually in the inspector. If a new model has new classes, attributes and methods, this may cause problems. Also it is assumed, that classes have unique names, this may not be true in all models, as the SAP Extractor uses FAMIX classes also for database tables.
 
 ![](https://raw.githubusercontent.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/master/wiki_pictures/ExplanationVisualization2.png)
 

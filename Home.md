@@ -1,4 +1,6 @@
-Welcome to the Moose-FAMIX-SAP-Extractor wiki!
+Please see the youtube video on how to install this software currently.
+
+This wiki is currently old and has to be updated.
 
 A list of use cases on how to use this extractor with SAP applications:  
 [Use Cases for the extractor](https://github.com/RainerWinkler/Moose-FAMIX-SAP-Extractor/wiki/Use-Cases-for-the-extractor).

@@ -7,6 +7,14 @@ The main entry point for the extraction is now `Z2MSE_EXTRACT_SAP2>>EXTRACT`. It
 Activities 2 March 2016
 Check that classes Z2MSE_EXTR_PACKAGES, ..._CLASSES and ... WHERE_USED_SAP work as described in the picture and ABAPDoc comment:
 ...WHERE_USED_SAP:
-GET_COMPONENTS_WHERE_USED: Added unit test, now failing.
+GET_COMPONENTS_WHERE_USED: Added unit test, now passing.
 
 ![Layout: Z2MSE_EXTR_WHERE_USED_SAP](figurestemp/2017.03.01 Layout Z2MSE_EXTR_WHERE_USED_SAP.png)
+
+Todo:
+- Check all other methods that they behave as describe and build unit test if needed 
+- Implement then the recursion so that using code is found up to nth iteration or without limit. Make sure that for each element a where used analysis is performed only once. So deleting G_CLASS_COMPONENTES_WHERE_USED after calling GET_COMPONENTS_WHERE_USED might be a too simple solution.
+- Implement the a logic look for used code this requires to perform the where-used analysis in the other direction. Do this to nth iteration or without limit.
+- Add tables when it fits
+- Add Web Dynpro when it fits
+- Add programs, functions, ...

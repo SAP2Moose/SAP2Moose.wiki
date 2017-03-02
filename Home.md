@@ -1,1 +1,1 @@
-To participate in the development see the informations in the [development documentation](../Development/)
+To participate in the development see the informations in the [development documentation](../wiki/Development/)

@@ -1,1 +1,1 @@
-Please follow the [Guideline](../Development/Guideline.md) if you plan to participate in the project.
+Please follow the [Guideline](./Guideline.md) if you plan to participate in the project.

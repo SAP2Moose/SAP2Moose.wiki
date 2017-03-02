@@ -8,3 +8,5 @@ Activities 2 March 2016
 Check that classes Z2MSE_EXTR_PACKAGES, ..._CLASSES and ... WHERE_USED_SAP work as described in the picture and ABAPDoc comment:
 ...WHERE_USED_SAP:
 GET_COMPONENTS_WHERE_USED: Added unit test, now failing.
+
+![Layout: Z2MSE_EXTR_WHERE_USED_SAP](figurestemp/2017.03.01 Layout Z2MSE_EXTR_WHERE_USED_SAP.png)

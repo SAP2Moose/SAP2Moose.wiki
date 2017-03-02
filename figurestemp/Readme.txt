@@ -1,0 +1,1 @@
+Add here only figures that will be used temporarily in the wiki.

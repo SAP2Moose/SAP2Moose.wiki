@@ -1,0 +1,1 @@
+Add all figures that will used for a longer period in the wiki here.

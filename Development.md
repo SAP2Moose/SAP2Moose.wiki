@@ -1,1 +1,1 @@
-Please follow the [Guideline](../Guideline) if you plan to participate in the project.
+Please follow the [Guideline](../Guideline/) if you plan to participate in the project.

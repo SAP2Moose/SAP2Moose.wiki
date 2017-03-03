@@ -13,6 +13,9 @@ Check that classes Z2MSE_EXTR_PACKAGES, ..._CLASSES and ... WHERE_USED_SAP work 
 
 ![Layout: Z2MSE_EXTR_WHERE_USED_SAP](figurestemp/2017.03.01 Layout Z2MSE_EXTR_WHERE_USED_SAP.png)
 
+
+![Layout: Z2MSE_EXTR_WHERE_USED_SAP](figurestemp/2017.03.03 Layout Z2MSE_EXTR_CLASSES.png)
+
 Todo:
 - Check all other methods that they behave as describe and build unit test if needed 
 - Implement then the recursion so that using code is found up to nth iteration or without limit. Make sure that for each element a where used analysis is performed only once. So deleting G_CLASS_COMPONENTES_WHERE_USED after calling GET_COMPONENTS_WHERE_USED might be a too simple solution.

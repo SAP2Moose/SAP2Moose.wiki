@@ -7,7 +7,8 @@ The main entry point for the extraction is now `Z2MSE_EXTRACT_SAP2>>EXTRACT`. It
 Activities 2 March 2016
 Check that classes Z2MSE_EXTR_PACKAGES, ..._CLASSES and ... WHERE_USED_SAP work as described in the picture and ABAPDoc comment:
 ...WHERE_USED_SAP:
-GET_COMPONENTS_WHERE_USED: Added unit test, now passing.
+- GET_COMPONENTS_WHERE_USED: Added unit test, now passing.
+- USED_BY_CLASS_COMPONENT: Unit test, OK
 
 ![Layout: Z2MSE_EXTR_WHERE_USED_SAP](figurestemp/2017.03.01 Layout Z2MSE_EXTR_WHERE_USED_SAP.png)
 

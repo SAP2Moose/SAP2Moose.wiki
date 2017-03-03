@@ -9,6 +9,7 @@ Check that classes Z2MSE_EXTR_PACKAGES, ..._CLASSES and ... WHERE_USED_SAP work 
 ...WHERE_USED_SAP:
 - GET_COMPONENTS_WHERE_USED: Added unit test, now passing.
 - USED_BY_CLASS_COMPONENT: Unit test, OK
+- ADD_USAGE_TO_MODEL: Not covered by Unit Tests
 
 ![Layout: Z2MSE_EXTR_WHERE_USED_SAP](figurestemp/2017.03.01 Layout Z2MSE_EXTR_WHERE_USED_SAP.png)
 

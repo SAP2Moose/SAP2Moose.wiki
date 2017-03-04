@@ -44,15 +44,31 @@ There are currently (March 2017) two templates. The templates are working progra
 
 `Z2MSE_MOOSE_EXTRACTOR` is the template for the first version of the extractor.
 ### Package structure
-`Z2MSE` is the main package. Contains the actual template and the first classes to be called.
+`Z2MSE` is the top package. All elements in this package are synchronized to the git repository.
 
-`Z2MSE_FAMIX` contains classes that implement the FAMIX model.
+`Z2MSE_MAIN` contains all packages with the core logic. 
+Execute Unit Tests with coverage on this package to get the actual test coveragge. Subpackages:
+
+- `Z2MSE_EXTRACT` contains classes to extract information from SAP
+- `Z2MSE_FAMIX` contains classes that implement the FAMIX model
+- `Z2MSE_MSE` contains classes to handle the mse file
+
+`Z2MSE_TEMPLATE` contains the programs with the template. 
+Run this program during tests. 
+Use this program to generate a single report that can run stand-alone on another system.
+
+`Z2MSE_TEST` contains a reference application that is used for integration tests. 
+If changes are made in this class, *unit tests* that behave as integration test will likely fail and have to be adapted.
+Top packages:
+
+- `Z2MSE_TEST_INITIAL_SELECTION` This package is selected in integration tests
+- `Z2MSE_TEST_NO_INITIAL_SELECTN` Contains elements that are not selected initially but will be selected due to the where-used-analysis.
+
+`Z2MSE_OBSOLETE` contains logic that is or *that is planned to become* obsolete. 
+
 
 `Z2MSE_SAP` contains SAP specific classes that are currently replaced by classes in package `Z2MSE_FAMIX`. It may become obsolete in the future. The current impression is, that it increases complexity without sufficient benefit.
 
-`Z2MSE_MSE` contains the logic to generate mse files.
-
-`Z2MSE_OBSOLETE` contains logic that is or *that is planned to become* obsolete. 
 
 ### Spin offs
 

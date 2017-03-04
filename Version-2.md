@@ -16,13 +16,22 @@ Check that classes Z2MSE_EXTR_PACKAGES, ..._CLASSES and ... WHERE_USED_SAP work 
 Class ..._CLASSES should now also correct with working Unit Tests. It is also tested that a repetitive call is correctly handled.
 ![Layout: Z2MSE_EXTR_WHERE_USED_SAP](figurestemp/2017.03.03 Layout Z2MSE_EXTR_CLASSES.png)
 
-Started 04.03.2017:
-Read table SEOMETAREL to add methods and attributes of implemented interfaces to the class
+Acchieved 04.03.2017:
+
+This are now the extractable elements:
+
+- Recursive calling classes
+- Add automatically implemented interfaces (But not yet with correct package)
+- Make an invocation from the interface method to the implementing methods
+- Do not connect interface attributes to the corresponding attribute of the class. There is no famix correspondence found. Maybe it is inheritance. Maybe the visualization tool needs additional logic to draw a line here.
+
+![Overview of classes](figures/v0.2.x extracted elements.png)
+
 
 Todo:
 
-
+- Remove reference to obsolete classes Z2MSE_SAP... in class Z2MSE_EXTR_PACKAGES
 - Add tables when it fits
 - Add Web Dynpro when it fits
 - Add programs, functions, ...
-- Implement the a logic look for used code this requires to perform the where-used analysis in the other direction. Do this to nth iteration or without limit.
+- Implement a logic that looks for used code this requires to perform the where-used analysis in the other direction. Do this to nth iteration or without limit.

@@ -35,3 +35,4 @@ Todo:
 - Add Web Dynpro when it fits
 - Add programs, functions, ...
 - Implement a logic that looks for used code this requires to perform the where-used analysis in the other direction. Do this to nth iteration or without limit.
+- Implement a function to compare mse files in unit tests in a way that only not equivalent files are reported.

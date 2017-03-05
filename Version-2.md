@@ -30,9 +30,7 @@ This are now the extractable elements:
 
 Todo:
 
-- Remove reference to obsolete classes Z2MSE_SAP... in class Z2MSE_EXTR_PACKAGES
-- Add tables when it fits
-- Add Web Dynpro when it fits
+- Add packages for interfaces and web Dynpro ABAP where it is missed
 - Add programs, functions, ...
 - Implement a logic that looks for used code this requires to perform the where-used analysis in the other direction. Do this to nth iteration or without limit.
 - Implement a function to compare mse files in unit tests in a way that only not equivalent files are reported.

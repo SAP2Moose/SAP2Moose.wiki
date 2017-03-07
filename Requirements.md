@@ -35,7 +35,9 @@ SAP_2_FAMIX_11		Extract attributes of classes
 SAP_2_FAMIX_13		Mapp attributes of classes to FAMIX.Attribute	
 		Interfaces	
 SAP_2_FAMIX_64		Methods that implement an interface are used by the interface method	
-			
+	
+SAP_2_FAMIX_65		Provide option to exclude usage of all interfaces that are in SAP namespace. Thus classname starts with neither 'Y', 'Z', '/' (This prevents selecting too much if the selection contains an exception class)
+		
 ####1.1.3	Common logic in case objects are used by classes	
 SAP_2_FAMIX_21		If a component is used by a class that is not selected, add this class to the model
 	

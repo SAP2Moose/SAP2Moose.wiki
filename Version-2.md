@@ -16,7 +16,7 @@ Check that classes Z2MSE_EXTR_PACKAGES, ..._CLASSES and ... WHERE_USED_SAP work 
 Class ..._CLASSES should now also correct with working Unit Tests. It is also tested that a repetitive call is correctly handled.
 ![Layout: Z2MSE_EXTR_WHERE_USED_SAP](figurestemp/2017.03.03 Layout Z2MSE_EXTR_CLASSES.png)
 
-Acchieved 04.03.2017:
+Acchieved 07.03.2017:
 
 This are now the extractable elements:
 
@@ -27,9 +27,10 @@ This are now the extractable elements:
 
 ![Overview of classes](figures/v0.2.x extracted elements.png)
 
-
+Issue #44 solved a problem that exception classes contain references to standard SAP interfaces. As these are used in many exception classes, too many elements where selected. This is now per default deactivated.
 Todo:
 
+- Add a tool to "harmonize" mse files for Unit Tests. This should simplify creating and maintaining Unit Tests
 - Add packages for interfaces and web Dynpro ABAP where it is missed
 - Add programs, functions, ...
 - Implement a logic that looks for used code this requires to perform the where-used analysis in the other direction. Do this to nth iteration or without limit.

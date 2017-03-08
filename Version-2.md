@@ -28,7 +28,40 @@ This are now the extractable elements:
 ![Overview of classes](figures/v0.2.x extracted elements.png)
 
 Issue #44 solved a problem that exception classes contain references to standard SAP interfaces. As these are used in many exception classes, too many elements where selected. This is now per default deactivated.
-Todo:
+
+Todo starting 08.03.2017:
+
+Add a new class to "harmonize" mse models in Unit tests. Convert
+
+    ( (FAMIX.Package (id: 1 )
+      (name 'Z2MSE_TEST_INITIAL_SELECTION'))
+    (FAMIX.Class (id: 2 )
+      (name 'Z2MSE_TEST_CL_A')
+      (modifiers 'ABAPGlobalClass')
+      (parentPackage (ref: 1)))
+    (FAMIX.Attribute (id: 4 )
+      (name 'Z2MSE_TEST_IF_A~ATTRIBUTE_A')
+      (parentType (ref: 2)))
+    (FAMIX.Method (id: 5 )
+      (name 'Z2MSE_TEST_IF_A~METHOD_A')
+      (signature 'Z2MSE_TEST_IF_A~METHOD_A')
+      (parentType (ref: 2)))
+    (FAMIX.Access
+      (accessor (ref: 14))
+      (variable (ref: 10)))
+
+To:
+
+    FAMIX.Package Z2MSE_TEST_INITIAL_SELECTION
+    FAMIX.Class Z2MSE_TEST_CL_A modifiers ABAPGlobalClass
+    FAMIX.Class Z2MSE_TEST_CL_A parentPackage Z2MSE_TEST_INITIAL_SELECTION
+    FAMIX.Attribute Z2MSE_TEST_CL_A>>Z2MSE_TEST_IF_A~ATTRIBUTE_A
+    FAMIX.Method Z2MSE_TEST_IF_A~METHOD_A signature Z2MSE_TEST_IF_A~METHOD_A
+    FAMIX.Access accessor Z2MSE_TEST_IF_A~METHOD_A variable Z2MSE_TEST_CL_A>>Z2MSE_TEST_IF_A~ATTRIBUTE_A
+
+Allow data to be entered in both formats. Sort and equalize both entries so that a table is returned that can easily be compared in Unit Tests.
+
+Thus replace id with the name
 
 - Add a tool to "harmonize" mse files for Unit Tests. This should simplify creating and maintaining Unit Tests
 - Add packages for interfaces and web Dynpro ABAP where it is missed

@@ -61,9 +61,11 @@ To:
 
 It allows data to be entered in both formats. Sort and equalizes both entries so that a table is returned that can easily be compared in Unit Tests.
 
-To Do 10.03.2017
+Done 10.03.2017
 - Use new class in existing Unit tests
 - Use new class to make complete integration tests using the model in package Z2MSE_TEST
+
+To Do 11.03.2017
 - Add packages for interfaces and web Dynpro ABAP where it is missed
 - Add programs, functions, ...
 - Implement a logic that looks for used code this requires to perform the where-used analysis in the other direction. Do this to nth iteration or without limit.

@@ -29,9 +29,9 @@ This are now the extractable elements:
 
 Issue #44 solved a problem that exception classes contain references to standard SAP interfaces. As these are used in many exception classes, too many elements where selected. This is now per default deactivated.
 
-Todo starting 08.03.2017:
+Done 10.03.2017:
 
-Add a new class to "harmonize" mse models in Unit tests. Convert
+The new class to "harmonize" mse models in Unit tests Z2MSE_MSE_HARMONIZE is added. It converts
 
     ( (FAMIX.Package (id: 1 )
       (name 'Z2MSE_TEST_INITIAL_SELECTION'))
@@ -59,11 +59,13 @@ To:
     FAMIX.Method Z2MSE_TEST_IF_A~METHOD_A signature Z2MSE_TEST_IF_A~METHOD_A
     FAMIX.Access accessor Z2MSE_TEST_IF_A~METHOD_A variable Z2MSE_TEST_CL_A>>Z2MSE_TEST_IF_A~ATTRIBUTE_A
 
-Allow data to be entered in both formats. Sort and equalize both entries so that a table is returned that can easily be compared in Unit Tests.
+It allows data to be entered in both formats. Sort and equalizes both entries so that a table is returned that can easily be compared in Unit Tests.
 
-Thus replace id with the name
+Done 10.03.2017
+- Use new class in existing Unit tests
+- Use new class to make complete integration tests using the model in package Z2MSE_TEST
 
-- Add a tool to "harmonize" mse files for Unit Tests. This should simplify creating and maintaining Unit Tests
+To Do 11.03.2017
 - Add packages for interfaces and web Dynpro ABAP where it is missed
 - Add programs, functions, ...
 - Implement a logic that looks for used code this requires to perform the where-used analysis in the other direction. Do this to nth iteration or without limit.

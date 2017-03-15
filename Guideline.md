@@ -22,7 +22,7 @@ Keep all texts correct and as short as possible. Computers can interprete length
 9. Actual security guidelines are to be applied (but are not yet specified here). *The coding must not add security problems to a system*. It must not threaten the stability of a system. Assume that it will run in productive development systems.
 
 ## SAP Releases and IT Infrastructure
-###Releases
+### Releases
 Unit Tests are developed for an ABAP 7.50 system so that new statements as TEST-SEAM and the constructore operators are working.
 
 Use only ABAP statements that are available on *NW AS ABAP 7.50 SP02*. Such a system is available by SAP for local [Installation](https://blogs.sap.com/2016/11/03/sap-nw-as-abap-750-sp02-developer-edition-to-download).

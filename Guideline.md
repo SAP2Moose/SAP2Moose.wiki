@@ -30,10 +30,10 @@ Use only ABAP statements that are available on *NW AS ABAP 7.50 SP02*. Such a sy
 In Unit Tests all new ABAP statements that are available for ABAP 7.50 can and shall be used.
 
 The application shall run on a ABAP 7.02 system. Use only old ABAP statements to acchieve this. The only exception are the statements TEST-SEAM and END-TEST-SEAM. These are automatically removed when the extraction program is generated.
-### ABAPGit
-Use *ABAPGit* to synchronize the global programming objects with your SAP System.
+### abapGit
+Use *abapGit* to synchronize the global programming objects with your SAP System.
 
-You may edit the *ABAPGit* files with coding using a text editor if required.
+You may edit the *abapGit* files with coding using a text editor if required.
 ### Generate program for extraction
 The application is developed with global classes. This is required to use *unit tests*.
 The program `Z2MSE_TRANSLATE_TO_LOCAL` is used to generate a simple program that is compatible to old releases. This is the extraction program that has to be implemented on the target system. Texts are provided currently in the file `z_moose_extractor_tests.txt` and can be added if required.

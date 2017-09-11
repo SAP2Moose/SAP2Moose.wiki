@@ -1,0 +1,10 @@
+# Installation
+
+# Develop the extractor
+[Development](https://github.com/SAP2Moose/SAP2Moose/wiki/Development)
+
+[Requirements](https://github.com/SAP2Moose/SAP2Moose/wiki/Requirements)
+
+[Guideline](https://github.com/SAP2Moose/SAP2Moose/wiki/Guideline)
+
+[Inner structure of the application](https://github.com/SAP2Moose/SAP2Moose/wiki/Inner-Structure-of-the-application)

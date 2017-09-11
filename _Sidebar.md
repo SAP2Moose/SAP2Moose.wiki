@@ -1,4 +1,5 @@
 # Installation
+[Installation](https://github.com/SAP2Moose/SAP2Moose/wiki/Installation)
 
 # Develop the extractor
 [Development](https://github.com/SAP2Moose/SAP2Moose/wiki/Development)

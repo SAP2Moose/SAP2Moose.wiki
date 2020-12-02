@@ -1,3 +1,8 @@
+Specific - Elements which are initially selected are marked as specific. This is needed because some elements where added to the model, just because they belong for instance to a class. A class will be added always with all components. 
+The system uses the flag specifc to decide whether a usage is to be derived.
+
+The following is old:
+
 Currently *Version 2* of the extractor is developed.
 
 The actual situation on 01 March 2017 was: ![Overview of classes](figurestemp/2017.03.01.Implement%20Version%202%20Overview.png) 
